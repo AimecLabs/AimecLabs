@@ -6,6 +6,12 @@ AimecLabs is focused on the systems required to move AI agents beyond isolated c
 
 [Website](https://aimec.io) · [WebMCP Demo](https://github.com/AimecLabs/aimec-webmcp-demo)
 
+## AIMEC Agent Toolbox
+
+[Browse the Agent Toolbox](https://aimec.io/developers/mcp/) or [submit a tool, API or MCP server for review](https://aimec.io/developers/).
+
+For a first integration, check the capability’s input schema and confirm which connection method your client supports. A directory listing lets an agent discover a capability. Running a restricted external tool requires a separate execution grant.
+
 ## What we are building
 
 ### Agent infrastructure
