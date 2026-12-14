@@ -54,6 +54,8 @@ The demo combines deterministic business diagnostics, local-model analysis, dura
 
 ## Research and experiments
 
+[Five calls, four tasks, three usable answers](labs/accepted-task-cost.md) is a hands-on Python exercise. Use it to see how retries, failed outputs and review time affect the cost of delivering an accepted result. It runs offline with no dependencies outside the standard library.
+
 AimecLabs also explores emerging infrastructure around:
 
 - browser agents and computer use
